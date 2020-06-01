@@ -8,3 +8,6 @@
 * Location list
 * Attribute list
 * Time series samples
+
+### Mutations
+* Inserting or updating time series samples
