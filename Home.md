@@ -2,7 +2,7 @@
 CESMII's Smart Manufacturing Innovation Platform™ (or SMIP™, for short) is a collection of technologies for simplifying access to manufacturing data by normalizing across protocols, enforcing a re-usable object model, and guaranteeing an interface contract for application development. These goals are implemented through the related Smart Manufacturing Profile™ (SM Profile™) project, a cooperation between OPC UA and CESMII Members, to create re-distributable and extensible Information Model that includes protocol bindings. Once applied by an adopting platform (such as the SMIP, or other commercial offerings) the developer interface to the object model is exposed through GraphQL. These documents describe this interface, and how to build raw payloads. Efforts to develop SDKs that provide a simplified adoption path fromspecific programming languages or environments are also discussed.
 
 ## GraphQL API
-* GraphQL in General
+* [Intro to GraphQL](https://github.com/cesmii/API/wiki/Intro-to-GraphQL)
 * GraphQL applied to Smart Manufacturing
 * SMIP GraphQL SDKs
 
