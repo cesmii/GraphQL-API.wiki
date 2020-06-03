@@ -4,6 +4,7 @@ CESMII's Smart Manufacturing Innovation Platform™ (or SMIP™, for short) is a
 ## GraphQL API
 * [Intro to GraphQL](https://github.com/cesmii/API/wiki/Intro-to-GraphQL)
 * [GraphQL applied to Smart Manufacturing](https://github.com/cesmii/API/wiki/GraphQL-applied-to-Smart-Manufacturing)
+* [SMIP GraphQL Endpoints](https://github.com/cesmii/API/wiki/SMIP-GraphQL-Endpoint)
 * [SMIP GraphQL SDKs](https://github.com/cesmii/API/wiki/SMIP-GraphQL-SDKs)
 
 ### Security and Authentication
