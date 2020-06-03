@@ -12,10 +12,10 @@ CESMII's Smart Manufacturing Innovation Platform™ (or SMIP™, for short) is a
 
 ### Queries
 * Type list
-* Equipment list
+* [Equipment list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-equipment)
 * Location list
-* Attribute list
-* Time series samples
+* [Attribute list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-attributes)
+* [Time Series Values](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-timeseries)
 
 ### Mutations
 * Inserting or updating time series samples
