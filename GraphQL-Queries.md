@@ -1,4 +1,4 @@
-In GraphQL, the endpoint is always the same, but the query payload changes to indicate the response payload you wish to retreive. For more information on accessing the GraphQL endpoint for your SMIP instance, see the page SMIP GraphQL Endpoint.
+In GraphQL, the endpoint is always the same, but the query payload changes to indicate the response payload you wish to retrieve. For more information on accessing the GraphQL endpoint for your SMIP instance, see the page SMIP GraphQL Endpoint.
 
 **<a name="query-equipment">Querying Equipment**
 
