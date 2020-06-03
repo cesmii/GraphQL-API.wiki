@@ -1,6 +1,6 @@
 In GraphQL, the endpoint is always the same, but the query payload changes to indicate the response payload you wish to retrieve. For more information on accessing the GraphQL endpoint for your SMIP instance, see the page SMIP GraphQL Endpoint.
 
-**<a name="query-equipment">Querying Instance Types (SM Profiles)**
+**<a name="query-types">Querying Equipment Types (SM Profiles)**
 
 The following query payload returns a list of Equipment Types (also known as SM Profiles) in a given SMIP instance:
 
@@ -11,6 +11,12 @@ The following query payload returns a list of Equipment Types (also known as SM 
 The following query payload returns a list of Equipment instances in a given SMIP instance:
 
 `query EquipmentListQuery { equipments { nodes  { displayName, id }  }  }`
+
+**<a name="query-locations">Querying Locations**
+
+The following query payload returns a list of Locations in a given SMIP instance:
+
+`query placeQuery {  places {    nodes {     displayName      partOf {        displayName      }    }  }}`
 
 **<a name="query-attributes">Querying Attributes**
 
