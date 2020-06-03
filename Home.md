@@ -16,7 +16,7 @@ Once applied by an adopting platform (such as the SMIP, or other commercial offe
 ### Queries
 * [Type (SM Profile) list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-types)
 * [Equipment list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-equipment)
-* Location list
+* [Location list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-locations)
 * [Attribute list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-attributes)
 * [Time Series Values](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-timeseries)
 
