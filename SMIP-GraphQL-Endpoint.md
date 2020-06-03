@@ -14,4 +14,4 @@ Once GraphQL is activated on your SMIP instance, you'll also have a basic web UI
 
 `https://[yoursmip.cesmii.net]/graphiql`
 
-From this UI, you can discover the schema of the endpoint, build and make queries against it, and previous responses, all from your web browser.
+From this UI, you can discover the schema of the endpoint, build and make queries against it, and previous responses, all from your web browser. Any query that you can build and post from GraphiQL can be used in any other programming language or development tool that supports HTTP Post and JSON parsing. Some example queries can be found on the page [GraphQL Queries}(https://github.com/cesmii/API/wiki/SMIP-GraphQL-Endpoint)
