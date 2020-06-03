@@ -21,4 +21,4 @@ Once applied by an adopting platform (such as the SMIP, or other commercial offe
 * [Time Series Values](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-timeseries)
 
 ### Mutations
-* Inserting or updating time series samples
+* [Inserting or updating time series samples](https://github.com/cesmii/API/wiki/Inserting-or-Updating-Time-Series-Samples)
