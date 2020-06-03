@@ -14,7 +14,7 @@ Once applied by an adopting platform (such as the SMIP, or other commercial offe
 * Handling Token Expiry
 
 ### Queries
-* Type list
+* [Type (SM Profile) list]((https://github.com/cesmii/API/wiki/GraphQL-Queries#query-types)
 * [Equipment list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-equipment)
 * Location list
 * [Attribute list](https://github.com/cesmii/API/wiki/GraphQL-Queries#query-attributes)
